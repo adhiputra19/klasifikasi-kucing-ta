@@ -1,0 +1,21 @@
+,Abyssinian,American Bobtail,American Curl,American Shorthair,Bengal,Birman,Bombay,British Shorthair,Egyptian Mau,Exotic Shorthair,Maine Coon,Manx,Norwegian Forest,Persian,Ragdoll,Russian Blue,Scottish Fold,Siamese,Sphynx,Turkish Angora
+Abyssinian,26,1,0,1,0,0,0,1,1,0,0,0,0,0,0,1,1,0,1,2
+American Bobtail,2,9,1,5,1,0,5,1,2,0,3,4,0,0,0,0,0,1,0,1
+American Curl,1,0,27,0,0,0,0,0,0,2,0,0,0,1,2,0,1,0,0,1
+American Shorthair,1,2,0,16,1,0,0,2,2,0,1,4,0,0,0,2,0,0,0,4
+Bengal,2,0,0,0,29,0,0,0,3,0,0,1,0,0,0,0,0,0,0,0
+Birman,0,0,0,0,0,26,0,0,0,0,0,0,0,0,8,0,0,1,0,0
+Bombay,0,0,0,0,0,0,33,1,0,0,0,0,0,0,0,1,0,0,0,0
+British Shorthair,2,4,0,2,0,0,0,23,0,0,0,1,0,0,0,2,1,0,0,0
+Egyptian Mau,0,3,1,1,4,0,1,1,22,0,0,2,0,0,0,0,0,0,0,0
+Exotic Shorthair,0,0,2,0,0,0,0,1,0,29,0,1,0,1,0,0,1,0,0,0
+Maine Coon,1,0,2,5,0,0,0,0,0,0,20,2,4,0,1,0,0,0,0,0
+Manx,1,1,0,0,0,1,0,0,1,1,0,27,2,0,0,0,0,1,0,0
+Norwegian Forest,0,0,0,0,0,0,0,0,0,0,1,0,34,0,0,0,0,0,0,0
+Persian,0,0,0,0,0,0,0,1,0,2,0,0,1,30,1,0,0,0,0,0
+Ragdoll,0,0,2,0,0,8,0,0,0,1,0,0,0,0,24,0,0,0,0,0
+Russian Blue,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,33,0,0,0,0
+Scottish Fold,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0,0,32,0,0,0
+Siamese,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,33,0,0
+Sphynx,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,0
+Turkish Angora,0,2,0,0,0,0,0,2,0,1,2,0,1,0,3,0,1,0,0,23
